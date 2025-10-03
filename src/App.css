@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Syne:wght@400..800&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+:root{
+    --color-pri : var(--color-neutral-50);
+    --color-sec : var(--color-black);
+}
+
+.dark{
+    --color-sec : var(--color-neutral-50);
+    --color-pri : var(--color-black);
+}
+
+
+@theme inline{
+    --color-primary : var(--color-pri);
+    --color-secondry : var(--color-sec);
+    --font-inter : "Inter" , 'sans';
+    --font-syne : "Syne" , 'sans';
+    --font-oswald : "Oswald",'sans';
+    --color-orange : #F54900 ;
+}
+
+
+
+@layer components {
+    .container {
+        @apply max-w-[1230px] mx-auto 
+    }
+}
