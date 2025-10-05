@@ -23,6 +23,47 @@
     --color-orange : #F54900 ;
 }
 
+@theme {
+
+    --animate-fadeIn : fadeIn ease-in-out 500ms ;
+    --animate-fadeOut : fadeOut ease-in-out 500ms ;
+    --animate-slide : slide ease-in-out 500ms forwards;
+    @keyframes fadeIn {
+        0%{
+            transform : scale(0.9) ;
+            opacity : 0 ;
+        }
+        100%{
+            transform : scale(1) ;
+            opacity : 1 ;
+            
+        }
+    }
+    @keyframes fadeOut {
+        0%{
+           transform : scale(1) ;
+            opacity : 1 ;
+           
+        }
+        100%{
+            
+            transform : scale(0.9) ;
+            opacity : 0 ;
+        }
+    }
+    @keyframes slide {
+    0% {
+        opacity: 0.75;
+        right: -120px;
+        bottom: -120px;
+    }
+    100% {
+        opacity: 1;
+        right: -80px;
+        bottom: -80px;
+    }
+}
+}
 
 
 @layer components {
