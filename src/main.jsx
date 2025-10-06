@@ -3,7 +3,7 @@ import App from "./App";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Product from "./pages/Product";
 import Home from "./pages/HomePage/Home";
-import Pricing from "./pages/Pricing";
+import Pricing from "./pages/PricingPage/Pricing";
 
 const router = createBrowserRouter([
   {
@@ -17,12 +17,10 @@ const router = createBrowserRouter([
       {
         path: "/product",
         element: <Product />,
-        children: [
-          {
-            path: ":productname",
-            element: <Pricing />,
-          },
-        ],
+      },
+      {
+        path: "/pricing",
+        element: <Pricing />,
       },
     ],
   },

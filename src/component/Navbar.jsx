@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router";
 
 export default function Navbar() {
   return (
@@ -86,7 +87,9 @@ export default function Navbar() {
           </svg>
           <nav>
             <ul className="flex items-center gap-10">
-              <li className="cursor-pointer ">Pricing</li>
+              <Link to={"/pricing"} className="cursor-pointer ">
+                Pricing
+              </Link>
               <li className="cursor-pointer ">Product</li>
               <li className="cursor-pointer ">About</li>
             </ul>
